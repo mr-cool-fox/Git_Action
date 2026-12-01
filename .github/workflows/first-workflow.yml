@@ -1,0 +1,25 @@
+name: My First GitHub Actions Workflow
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Welcome Message
+        run: echo "Hello from GitHub Actions!"
+
+      - name: Show Current Date
+        run: date
+
+      - name: Show Repository
+        run: |
+          echo "Repository is: ${{ github.repository }}"
+
+      - name: Show Current Branch
+        run: 'echo "Current branch is: ${{ github.ref_name }}"'
+
